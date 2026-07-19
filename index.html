@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RENÉVA — Clinique de Beauté &amp; Bien-Être</title>
+<meta name="description" content="RENÉVA, clinique de beauté et bien-être de luxe. Coiffure, soins du visage, esthétique médicale, dentisterie, spa et bien plus, dans un seul lieu d'exception.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Loader -->
+<div id="loader">
+  <div class="loader-mark">R</div>
+  <div class="loader-word">Renéva</div>
+  <div class="loader-bar"></div>
+</div>
+<div id="progress"></div>
+
+<!-- Header -->
+<header id="siteHeader">
+  <div class="container nav-inner">
+    <a href="#home" class="logo">
+       <span class="logo-text">RENÉVA</span>
+   
+    </a>
+
+    <nav class="main-nav">
+      <ul>
+        <li><a href="#maison" class="nav-link">Maison</a></li>
+        <li class="has-mega">
+          <a href="#services" class="nav-link">Services <span class="caret"></span></a>
+          <div class="mega">
+            <div class="mega-title">Nos univers</div>
+            <a href="hair-studio.html">Hair Studio</a>
+            <a href="#services">Skin Care</a>
+            <a href="#services">Médecine Esthétique</a>
+            <a href="#services">Dentisterie</a>
+            <a href="#services">Nails</a>
+            <a href="#services">Foot Care</a>
+            <a href="#services">Spa &amp; Wellness</a>
+            <a href="#services">Bridal Beauty</a>
+          </div>
+        </li>
+        <li><a href="#gallery" class="nav-link">Galerie</a></li>
+
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="nav-cta">
+      <a href="#contact" class="btn btn-primary">Réserver</a>
+      <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <ul>
+    <li><a href="#home">Accueil</a></li>
+    <li><a href="#maison">Maison</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#gallery">Galerie</a></li>
+    <li><a href="#faq">FAQ</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  
+</div>
+
+<!-- HERO — split editorial -->
+<section class="hero" id="home">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <div class="hero-tagline reveal-u">Renaître · Rayonner · Vous</div>
+      <h1 class="reveal-u delay-1">L'Excellence<br><em>de la Beauté</em></h1>
+      <p class="hero-sub reveal-u delay-2">Une clinique de beauté et bien-être de haute facture, où coiffure, soins esthétiques, médecine et spa se rencontrent en un seul lieu d'exception.</p>
+      <div class="hero-btns reveal-u delay-3">
+        <a href="#maison" class="btn btn-outline">Découvrir RENÉVA</a>
+        <a href="#contact" class="btn btn-primary">Prendre rendez-vous</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-frame reveal-img">
+        <img src="images/brid.jpeg" alt="Expérience beauté RENÉVA" loading="eager">
+      </div>
+      <div class="hero-caption">
+        <span>12+</span> années au service de votre beauté
+      </div>
+    </div>
+  </div>
+  <div class="scroll-indicator"><span>Scroll</span><div class="line"></div></div>
+</section>
+
+<!-- BRAND STATEMENT -->
+<section class="statement">
+  <div class="container">
+    <p class="statement-text reveal">Plus qu'un soin.<br><em>Une expérience.</em></p>
+    <p class="statement-sub reveal delay-1">Chez RENÉVA, chaque geste est pensé, chaque instant est mesuré. Nous ne traitons pas des demandes, nous composons des parcours — dans la discrétion, l'exigence et le raffinement qui définissent la maison.</p>
+  </div>
+</section>
+
+<!-- SERVICES / EXPERTISES — interactive editorial list -->
+<section id="services" class="services">
+  <div class="container services-grid">
+    <div class="services-list-wrap reveal-l">
+      <div class="eyebrow">Nos Expertises</div>
+      <ul class="services-list" id="servicesList">
+        <li class="service-item active" data-img="images/hair4.jpeg" data-index="01">
+          <div class="service-row">
+            <span class="s-num">01</span>
+            <span class="s-name">Hair Studio</span>
+            <span class="s-arrow">→</span>
+          </div>
+          <p class="s-desc">Balayage, coloration, extensions et coiffure de mariée, sculptés par des mains expertes.</p>
+        </li>
+        <li class="service-item" data-img="images/skin2.jpeg" data-index="02">
+          <div class="service-row">
+            <span class="s-num">02</span>
+            <span class="s-name">Skin Care</span>
+            <span class="s-arrow">→</span>
+          </div>
+          <p class="s-desc">Hydrafacial, anti-âge et microneedling, pour une peau révélée dans sa vérité.</p>
+        </li>
+        <li class="service-item" data-img="images/botox.jpg" data-index="03">
+          <div class="service-row">
+            <span class="s-num">03</span>
+            <span class="s-name">Médecine Esthétique</span>
+            <span class="s-arrow">→</span>
+          </div>
+          <p class="s-desc">Botox, fillers et skin boosters, administrés par des médecins spécialisés.</p>
+        </li>
+        <li class="service-item" data-img="images/dentisterie.jpg" data-index="04">
+          <div class="service-row">
+            <span class="s-num">04</span>
+            <span class="s-name">Dentisterie</span>
+            <span class="s-arrow">→</span>
+          </div>
+          <p class="s-desc">Blanchiment et Hollywood Smile, pour un sourire à la hauteur de votre allure.</p>
+        </li>
+        <li class="service-item" data-img="images/ongle2.jpeg" data-index="05">
+          <div class="service-row">
+            <span class="s-num">05</span>
+            <span class="s-name">Nails</span>
+            <span class="s-arrow">→</span>
+          </div>
+          <p class="s-desc">Manucure, pédicure et nail art, précis jusqu'au moindre détail.</p>
+        </li>
+        <li class="service-item" data-img="images/massage.jpeg" data-index="06">
+          <div class="service-row">
+            <span class="s-num">06</span>
+            <span class="s-name">Spa &amp; Wellness</span>
+            <span class="s-arrow">→</span>
+          </div>
+          <p class="s-desc">Massages signature et rituels corps, dans des espaces pensés pour le silence.</p>
+        </li>
+        <li class="service-item" data-img="images/brid.jpeg" data-index="07">
+          <div class="service-row">
+            <span class="s-num">07</span>
+            <span class="s-name">Bridal Beauty</span>
+            <span class="s-arrow">→</span>
+          </div>
+          <p class="s-desc">Le jour J, sublimée dans les moindres détails, du premier essai au grand jour.</p>
+        </li>
+      </ul>
+    </div>
+
+    <div class="services-visual reveal-r">
+      <div class="services-visual-frame" id="servicesVisual">
+        <img src="images/hair4.jpeg" alt="Hair Studio" id="servicesImg">
+        <div class="services-visual-placeholder" id="servicesPlaceholder">
+          <span>RENÉVA</span>
+          <p>Visuel à venir</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LA MAISON -->
+<section id="maison" class="maison">
+  <div class="container maison-grid">
+    <div class="maison-media reveal-l">
+      <img src="images/skin3.jpeg" alt="La Maison RENÉVA" loading="lazy">
+      <div class="float-card">
+        <div class="num">12+</div>
+        <div class="lbl">Années d'excellence</div>
+      </div>
+    </div>
+    <div class="maison-text reveal-r">
+      <div class="eyebrow">La Maison</div>
+      <h2>Une clinique pensée comme une œuvre</h2>
+      <p>RENÉVA n'est pas un salon de beauté. C'est une clinique de beauté et de bien-être où chaque discipline — coiffure, soins de la peau, médecine esthétique, dentisterie, spa — est confiée à des praticiens d'exception, dans un cadre digne des plus belles maisons.</p>
+      <ul class="maison-values">
+        <li>Expertise</li>
+        <li>Discrétion</li>
+        <li>Excellence</li>
+        <li>Personnalisation</li>
+      </ul>
+      <a href="#services" class="btn btn-outline">Nos univers de beauté</a>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery-section" id="gallery">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow" style="justify-content:center;">Galerie</div>
+      <h2>Chaque détail, une signature</h2>
+      <p>Un aperçu de nos réalisations à travers toutes nos disciplines.</p>
+    </div>
+    <div class="gallery-filters reveal">
+      <button class="filter-btn active" data-filter="all">Tout</button>
+      <button class="filter-btn" data-filter="hair">Hair Studio</button>
+      <button class="filter-btn" data-filter="skin">Aesthetic</button>
+      <button class="filter-btn" data-filter="nails">Nails</button>
+      <button class="filter-btn" data-filter="spa">Spa</button>
+      <button class="filter-btn" data-filter="bridal">Bridal</button>
+    </div>
+    <div class="masonry" id="masonry"></div>
+  </div>
+</section>
+
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" id="lbClose" aria-label="Fermer">✕</button>
+  <button class="lightbox-nav lb-prev" id="lbPrev" aria-label="Précédent">‹</button>
+  <img src="" alt="" id="lbImg">
+  <button class="lightbox-nav lb-next" id="lbNext" aria-label="Suivant">›</button>
+</div>
+<!-- PRICING -->
+
+      
+
+
+<!-- VIDEOS -->
+<section id="videos">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow" style="justify-content:center;">En Mouvement</div>
+      <h2>Nos rituels en vidéo</h2>
+      <p>Découvrez l'expérience RENÉVA, geste par geste.</p>
+    </div>
+    <div class="video-grid">
+      <div class="video-card reveal delay-1">
+        <video autoplay muted loop playsinline preload="auto" poster="images/hair4.jpeg">
+          <source src="videos/balayage5.mp4" type="video/mp4">
+        </video>
+        <button class="play-btn" aria-label="Lire la vidéo"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button>
+        <div class="video-label">Balayage Signature — Hair Studio</div>
+      </div>
+      <div class="video-card reveal delay-2">
+        <video autoplay muted loop playsinline preload="auto" poster="images/skin2.jpeg">
+          <source src="videos/skincare.mp4" type="video/mp4">
+        </video>
+        <button class="play-btn" aria-label="Lire la vidéo"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button>
+        <div class="video-label">Rituel Hydrafacial — Skin Care</div>
+      </div>
+      <div class="video-card reveal delay-3">
+        <video autoplay muted loop playsinline preload="auto" poster="images/massage.jpeg">
+          <source src="videos/spa.mp4" type="video/mp4">
+        </video>
+        <button class="play-btn" aria-label="Lire la vidéo"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button>
+        <div class="video-label">Massage Signature — Spa</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIAL — editorial quote -->
+<section class="testi-section">
+  <div class="container testi-wrap">
+    <div class="eyebrow" style="justify-content:center;">Témoignages</div>
+    <div class="testi-rotator" id="testiRotator">
+      <blockquote class="testi-quote active" data-i="0">
+        <p>« Une expérience pensée dans les moindres détails. »</p>
+        <cite>— Cliente RENÉVA, Hair Studio</cite>
+      </blockquote>
+      <blockquote class="testi-quote" data-i="1">
+        <p>« L'équipe médicale est d'un professionnalisme remarquable. Résultats naturels, accompagnement irréprochable. »</p>
+        <cite>— Cliente RENÉVA, Médecine Esthétique</cite>
+      </blockquote>
+      <blockquote class="testi-quote" data-i="2">
+        <p>« Ma préparation mariée chez RENÉVA restera un souvenir inoubliable. »</p>
+        <cite>— Cliente RENÉVA, Bridal Beauty</cite>
+      </blockquote>
+    </div>
+    <div class="testi-dots" id="testiDots">
+      <button class="dot active" data-i="0" aria-label="Témoignage 1"></button>
+      <button class="dot" data-i="1" aria-label="Témoignage 2"></button>
+      <button class="dot" data-i="2" aria-label="Témoignage 3"></button>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING CTA -->
+<section class="pricing-cta">
+  <div class="container">
+    <p class="pc-text reveal">Chaque expérience RENÉVA<br>est pensée sur mesure.</p>
+    <a href="#contact" class="btn btn-outline reveal delay-1">Découvrir nos prestations</a>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow" style="justify-content:center;">Questions</div>
+      <h2>Foire aux questions</h2>
+    </div>
+    <div class="faq-list reveal">
+      <div class="faq-item active">
+        <div class="faq-q">Comment réserver un rendez-vous ?<span class="plus"></span></div>
+        <div class="faq-a"><p>Vous pouvez réserver directement via notre formulaire de contact, par WhatsApp ou par téléphone. Notre équipe vous confirmera votre créneau sous 24h.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Proposez-vous une consultation préalable ?<span class="plus"></span></div>
+        <div class="faq-a"><p>Oui, chaque soin de médecine esthétique et dentaire débute par une consultation personnalisée avec l'un de nos spécialistes.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Quels moyens de paiement acceptez-vous ?<span class="plus"></span></div>
+        <div class="faq-a"><p>Carte bancaire, espèces et virement. Des facilités de paiement sont disponibles pour certains soins.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Puis-je annuler ou reporter mon rendez-vous ?<span class="plus"></span></div>
+        <div class="faq-a"><p>Toute modification est possible jusqu'à 24h avant le rendez-vous, sans frais.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING CTA -->
+<section class="booking-cta">
+  <div class="container">
+    <p class="bc-text reveal">Votre prochaine expérience<br>commence ici.</p>
+    <div class="bc-btns reveal delay-1">
+      <a href="#contact" class="btn btn-primary">Prendre rendez-vous</a>
+      <a href="#contact" class="btn btn-outline-light">Nous contacter</a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact-section" id="contact">
+  <div class="container contact-grid">
+    <div class="contact-info reveal-l">
+      <div class="eyebrow" style="color:var(--champagne);">Contact</div>
+      <h2>Prenez rendez-vous</h2>
+      <p>Notre équipe se tient à votre disposition pour composer votre parcours beauté sur-mesure.</p>
+      <div class="contact-item">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M3 5a2 2 0 012-2h3l2 5-2 1a11 11 0 006 6l1-2 5 2v3a2 2 0 01-2 2A16 16 0 013 5z"/></svg></div>
+        <div><div class="lbl">Téléphone</div><div class="val">+213 676606213</div></div>
+      </div>
+      <div class="contact-item">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M3 5h18v14H3zM3 5l9 8 9-8"/></svg></div>
+        <div><div class="lbl">Email</div><div class="val">contact@reneva-clinic.com</div></div>
+      </div>
+      <div class="contact-item">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.5 7-12a7 7 0 10-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></div>
+        <div><div class="lbl">Adresse</div><div class="val"> Algérie ,Tlemcen , Sabra</div></div>
+      </div>
+      <div class="social-row">
+        <a href="https://wa.me/213676606213" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M21 12a9 9 0 11-4.2-7.6L21 3l-1 4.5A9 9 0 0121 12z"/></svg></a>
+        <a href="https://www.instagram.com/halahala" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg></a>
+        <a href="https://www.facebook.com/ferhahhala" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M15 3h-2a5 5 0 00-5 5v3H6v4h2v6h4v-6h3l1-4h-4V8a1 1 0 011-1h3z"/></svg></a>
+      </div>
+    </div>
+    <form class="contact-form reveal-r" id="contactForm">
+      <div class="form-row">
+        <div class="field"><label>Nom complet</label><input type="text" id="name" required></div>
+        <div class="field"><label>Téléphone</label><input type="tel" id="phone" required></div>
+      </div>
+      <div class="field"><label>Email</label><input type="email" id="email" required></div>
+      <div class="field">
+        <label>Service souhaité</label>
+       <select id="service">
+          <option>Hair Studio</option><option>Skin Care</option><option>Médecine Esthétique</option>
+          <option>Dentisterie</option><option>Nails</option><option>Foot Care</option>
+          <option>Spa &amp; Wellness</option><option>Bridal Beauty</option>
+        </select>
+      </div>
+      <div class="field"><label>Message</label><textarea id="message"></textarea></div>
+      <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Envoyer la demande</button>
+    </form>
+  </div>
+  <div class="container" style="margin-top:50px;">
+    <iframe class="map-embed" style="width:100%;" src="https://maps.google.com/maps?q=Sabra,Tlemcen,Algeria&t=&z=14&ie=UTF8&iwloc=&output=embed" loading="lazy"></iframe>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container footer-grid">
+    <div>
+      <div class="footer-logo"><span class="r-mark">R</span> RENÉVA</div>
+      <p style="max-width:280px;font-size:.88rem;">Clinique de beauté et bien-être de luxe. Renaître. Rayonner. Vous.</p>
+    </div>
+    <div class="footer-col">
+      <h5>Navigation</h5>
+      <ul>
+        <li><a href="#maison">Maison</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#gallery">Galerie</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Univers</h5>
+      <ul>
+        <li><a href="hair-studio.html">Hair Studio</a></li>
+        <li><a href="#services">Skin Care</a></li>
+        <li><a href="#services">Médecine Esthétique</a></li>
+        <li><a href="#services">Spa &amp; Wellness</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Newsletter</h5>
+      <p style="font-size:.85rem;">Recevez nos actualités et offres exclusives.</p>
+      <form class="newsletter-form" id="newsletterForm">
+        <input type="email" placeholder="Votre email" required>
+        <button type="submit">S'inscrire</button>
+      </form>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span class="credit">© 2026 RENÉVA — Clinique de Beauté &amp; Bien-Être. Tous droits réservés.</span>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="Retour en haut"><svg viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+<script src="js/script.js"></script>
+</body>
+</html>
